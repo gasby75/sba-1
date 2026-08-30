@@ -1,0 +1,9 @@
+For this project, I practiced using git and gitHub to manage a simulated web development project. I started by creating a GitHub repository and cloning it to my local computer. I then created a feature branch called feature/header. On this branch, I created an index.html file and added a basic header section. I staged and committed the changes using a descriptive commit message.
+
+Next, I returned to the main branch and created a second branch called feature/footer. On this branch, I added a footer section to the HTML file and committed the changes. I then returned to the feature/header branch and made a different change to the footer. This allowed me to simulate two developers making changes to the same part of a project.
+
+I merged the feature/footer branch into main and then attempted to merge feature/header. Git identified a merge conflict because both branches had different changes to the same file. I used git status to identify the conflicted file and opened index.html in VS Code. I reviewed the conflict markers and resolved the conflict by combining the useful changes from both branches. I then staged the resolved file and committed the merge.
+
+Finally, I pushed my work to GitHub and created a pull request from main to review/main. The pull request process is valuable because it allows developers to review changes before they are accepted. Peer reviews can help identify errors, improve code quality, and encourage collaboration.
+
+Overall, this project helped me understand how Git branches, commits, merges, conflict resolution, and pull requests work together in a software development workflow.
